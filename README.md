@@ -329,6 +329,12 @@
 There are many other great open-source projects to contribute to.\
 Head to the [GitHub Explore](https://github.com/explore) page and search for other great projects as well.
 
+## 📚 Beginner Resources
+
+- https://docs.github.com/en/get-started
+- https://www.freecodecamp.org/
+- https://firstcontributions.github.io/
+
 
 
 
